@@ -2,6 +2,14 @@
 
 言签（`yanxu-jwt`）是纯言序的 JWT 库，专注于可审计的 HS256 签发与验证。它自行实现任意字节的无填充 URL Base64，使用标准库 HMAC-SHA-256 与恒时比较，并固定算法以避免 `none` 与算法混淆。
 
+## 安装
+
+使用言包添加到当前项目：
+
+```sh
+yanbao add 言签 --git https://github.com/yanxulang/yanxu-jwt.git --version '^0.1'
+```
+
 ```yanxu
 引「包:言签」为 言签；
 
