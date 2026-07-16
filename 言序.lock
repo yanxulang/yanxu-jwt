@@ -1,5 +1,5 @@
 lock_version = 2
-manifest_checksum = "39ad72ecd6679cd2f8fd1f7b2dfa561081c05ca0f430a86427908ddc0ec21341"
+manifest_checksum = "392d52a00959dea0ac9be3bcda19b744f16ca2869a4946bd2b83cbb9787aefb1"
 target = "x86_64-pc-windows-msvc"
 generator = "1.1.6"
 package = []
