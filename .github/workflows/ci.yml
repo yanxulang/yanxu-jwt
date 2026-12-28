@@ -21,7 +21,7 @@ jobs:
         with:
           repository: YanXuLang/yanxu
           path: .yanxu/toolchain
-          ref: v1.1.11
+          ref: v2.0.0
       - name: 构建当前稳定言序
         run: cargo build --manifest-path .yanxu/toolchain/Cargo.toml --locked --bin yanxu
       - name: 清单、权限与文档结构
@@ -36,9 +36,9 @@ jobs:
           test "$(find benchmarks -type f -name '*.yx' | wc -l)" -eq 1
           test "$(find integration -type f -name '*.yx' | wc -l)" -eq 1
           test "$(find integration -type f -name '*.py' | wc -l)" -eq 1
-          grep -F '版本 = "1.0.0"' 言序.toml
-          grep -F '公 定 版本：文 为 「1.0.0」；' src/言签.yx
-          grep -F '言序 = ">=1.1.6"' 言序.toml
+          grep -F '版本 = "2.0.0"' 言序.toml
+          grep -F '公 定 版本：文 为 「2.0.0」；' src/言签.yx
+          grep -F '言序 = ">=2.0.0"' 言序.toml
           grep -F '许可 = "MIT"' 言序.toml
           grep -F '文件 = []' 言序.toml
           grep -F '网络 = []' 言序.toml
@@ -98,10 +98,8 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - toolchain: 言序 1.1.11
-            ref: v1.1.11
-          - toolchain: 言序 1.1.6
-            ref: v1.1.6
+          - toolchain: 言序 2.0.0
+            ref: v2.0.0
     steps:
       - uses: actions/checkout@df4cb1c069e1874edd31b4311f1884172cec0e10 # v6
       - uses: actions/checkout@df4cb1c069e1874edd31b4311f1884172cec0e10 # v6
@@ -127,30 +125,18 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - toolchain: 言序 1.1.11
-            ref: v1.1.11
+          - toolchain: 言序 2.0.0
+            ref: v2.0.0
             os: ubuntu-latest
             benchmark: true
-          - toolchain: 言序 1.1.11
-            ref: v1.1.11
+          - toolchain: 言序 2.0.0
+            ref: v2.0.0
             os: macos-15
             benchmark: true
-          - toolchain: 言序 1.1.11
-            ref: v1.1.11
+          - toolchain: 言序 2.0.0
+            ref: v2.0.0
             os: windows-latest
             benchmark: true
-          - toolchain: 言序 1.1.6
-            ref: v1.1.6
-            os: ubuntu-latest
-            benchmark: false
-          - toolchain: 言序 1.1.6
-            ref: v1.1.6
-            os: macos-15
-            benchmark: false
-          - toolchain: 言序 1.1.6
-            ref: v1.1.6
-            os: windows-latest
-            benchmark: false
     steps:
       - uses: actions/checkout@df4cb1c069e1874edd31b4311f1884172cec0e10 # v6
       - uses: actions/checkout@df4cb1c069e1874edd31b4311f1884172cec0e10 # v6
