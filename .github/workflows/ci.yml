@@ -133,7 +133,7 @@ jobs:
             benchmark: true
           - toolchain: 言序 1.1.11
             ref: v1.1.11
-            os: macos-latest
+            os: macos-15
             benchmark: true
           - toolchain: 言序 1.1.11
             ref: v1.1.11
@@ -145,7 +145,7 @@ jobs:
             benchmark: false
           - toolchain: 言序 1.1.6
             ref: v1.1.6
-            os: macos-latest
+            os: macos-15
             benchmark: false
           - toolchain: 言序 1.1.6
             ref: v1.1.6
